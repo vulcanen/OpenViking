@@ -5,6 +5,6 @@ description = "OpenViking MCP Server - RAG query capabilities via Model Context 
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "openviking>=0.1.6",
+    "openviking>=0.3.9",
     "mcp>=1.8.0",
 ]
